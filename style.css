@@ -1,0 +1,1422 @@
+:root{
+  --light-black:#45474B;
+  --orange: #F97300;
+  --pink: #EB3678;
+  --menu-bg: #37353E;
+  --black: #000;
+  --black-bg: #222831;
+  --gray-bg: #393E46;
+  --white: #fff;
+  --active-bg: #4F1C51;
+  --box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  --linkedin: #0077B5; 
+  --instagram: #ee2a7b;
+  --twitter: #25d366;
+  --facebook: #0866ff;
+  --youtube: #ff0000;
+  --border:.1rem solid rgba(0,0,0,.1);
+}
+
+*{
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  outline: none; border:none;
+  text-decoration: none;
+  text-transform: capitalize;
+  transition:all .2s linear;
+  transition:width none;
+}
+
+html{
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-padding-top: 5rem;
+  scroll-behavior: smooth;
+}
+
+html::-webkit-scrollbar{
+    width:1rem;
+}
+
+html::-webkit-scrollbar-track{
+    background: var(--active-bg);
+}
+
+html::-webkit-scrollbar-thumb{
+    background: var(--orange);
+}
+
+body {
+  margin: 0;
+  background: #f5f5f5;
+  color: #333;
+  /* transition: background 0.3s, color 0.3s; */
+}
+
+/* Dark Mode */
+.dark-mode {
+  background: #1a1a1a;
+  color: var(--white);
+}
+.dark-mode .navbar {
+  background: #333;
+  color: var(--light-black);
+}
+
+.dark-mode .component {
+  background: #697565;
+}
+
+.dark-mode #header{
+  background: #524C42;
+}
+
+/* main header */
+
+.main-header h2{
+  text-align: center;
+  background: var(--light-black);
+  padding: 1.5rem;
+  font-size: 2.4rem;
+  color: var(--white);
+  margin-bottom: 5rem;
+}
+
+main{
+  margin-left: 1%;
+  margin-right: 1%;
+}
+
+main .component {
+  padding: 40px;
+  background: var(--white);
+  margin: 4rem auto;
+  max-width: 1100px;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow);
+  margin-bottom: 5rem;
+}
+
+.title{
+  margin-bottom: 3rem;
+}
+
+.title span{
+  font-size: 2.4rem;
+  font-weight: bolder;
+}
+
+/* Header Section Starts From Here */
+
+#main-header{
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: var(--white);
+  box-shadow: var(--box-shadow);
+}
+
+.navbar .logo{
+  font-size: 2.3rem;
+  font-weight: bold;
+  color: var(--orange);
+}
+
+.navbar .logo span{
+  color: var(--pink);
+}
+
+.navbar .nav-links{
+  font-size: 1.8rem;
+}
+
+.navbar .nav-links a{
+  color: var(--orange);
+  margin: 0 .5rem;
+}
+
+.navbar .nav-links a:hover{
+  color: var(--pink);
+}
+
+.navbar button{
+  height: 4.5rem;
+  width: 4.5rem;
+  line-height: 4.5rem;
+  border-radius: .5rem;
+  background: var(--pink);
+  cursor: pointer;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar button i{
+  color: var(--white);
+  font-size: 1.8rem;
+}
+
+.navbar button:hover i{
+  color: var(--light-black);
+
+}
+
+.navbar button:hover{
+  background: var(--orange);
+}
+
+
+/* Header Section Ends From Here */
+
+/* Home Section Starts From Here */
+
+main section .home .home-container{
+  text-align: center;
+  margin-top: 12rem;
+  margin-bottom: 4rem;
+}
+
+main section .home .home-container h1{
+  font-size: 3rem;
+}
+
+main section .home .home-container p{
+  font-size: 1.5rem;
+}
+
+/* Home Section Ends From Here */
+
+/* Menu Section Starts From Here */
+
+/* menu 01 */
+
+main .component .menu-component .menu-component-container .menu .menu-container .icon-bar {
+  width: 100%;
+  background-color: var(--menu-bg);
+  overflow: auto;
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .icon-bar a {
+  float: left;
+  width: 20%;
+  text-align: center;
+  padding: 12px 0;
+  transition: all 0.3s ease;
+  color: var(--orange);
+  font-size: 3rem;
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .icon-bar a:hover {
+  background-color: var(--black);
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .icon-bar .active {
+  background-color: var(--active-bg);
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container h2{
+  font-size: 3rem;
+}
+
+/* menu 02 */
+
+main .component .menu-component .menu-component-container .menu .menu-container .navbar {
+  width: 100%;
+  background-color: var(--menu-bg);
+  overflow: auto;
+  
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .navbar i{
+  color: var(--orange);
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .navbar a {
+  float: left;
+  padding: 12px 24px;
+  color: var(--white);
+  text-decoration: none;
+  font-size: 17px;
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .navbar a:hover {
+  background-color: var(--black);
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .navbar .active {
+  background-color: var(--active-bg);
+}
+
+/* menu 03 */
+
+
+main .component .menu-component .menu-component-container .menu .menu-container .header{
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 1%;
+  background: var(--menu-bg);
+  box-shadow: var(--box-shadow);
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .header .logo{
+  font-size: 2.5rem;
+  font-weight: bolder;
+  color: var(--white);
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .header .logo i{
+  color:var(--orange);
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .header .navbar-third a{
+  font-size: 1.7rem;
+  margin:0 1rem;
+  color: var(--white);
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .header .navbar-third a:hover{
+  color:var(--orange);
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .header .icons div{
+  height: 4.5rem;
+  width: 4.5rem;
+  line-height: 4.5rem;
+  border-radius: .5rem;
+  background: var(--white);
+  color: var(--orange);
+  font-size: 2rem;
+  margin-left: .3rem;
+  cursor: pointer;
+  text-align: center;
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .header .icons div:hover{
+  background: var(--orange);
+  color: var(--white);
+}
+
+/* menu 04 */
+
+main .component .menu-component .menu-component-container .menu .menu-container .row {
+  display: flex;
+  min-height: 50rem;
+}
+
+/* Left column (menu) */
+main .component .menu-component .menu-component-container .menu .menu-container .left {
+  flex: 35%;
+  padding: 15px 0;
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .left h2 {
+  padding-left: 8px;
+  color: var(--white);
+}
+
+/* Right column (page content) */
+main .component .menu-component .menu-component-container .menu .menu-container .right {
+  flex: 65%;
+  padding: 15px;
+  color: var(--white);
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .right h2{
+  font-size: 3.2rem;
+  color: var(--pink);
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container .right p{
+  font-size: 1.4rem;
+  color: var(--white);
+}
+
+/* Style the search box */
+main .component .menu-component .menu-component-container .menu .menu-container #mySearch {
+  width: 100%;
+  font-size: 18px;
+  padding: 11px;
+  border: 1px solid var(--black);
+}
+
+/* Style the navigation menu inside the left column */
+main .component .menu-component .menu-component-container .menu .menu-container #myMenu {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container #myMenu li a {
+  padding: 12px;
+  text-decoration: none;
+  color: var(--orange);
+  display: block;
+  font-size: 1.7rem;
+}
+
+main .component .menu-component .menu-component-container .menu .menu-container #myMenu li a:hover {
+  background-color: var(--white);
+}
+
+
+
+/* Menu Section Ends From Here */
+
+/* Images Section Starts From Here */
+
+/* Image 01 */
+
+
+main .component .image-component .slideshow .slideshow-containers .slideshow-container .mySlides {display: none}
+img {vertical-align: middle;}
+
+
+/* Slideshow container */
+main .component .image-component .slideshow .slideshow-containers .slideshow-container{
+  /* max-width: 1000px; */
+  position: relative;
+  margin: auto;
+}
+
+/* Next & previous buttons */
+main .component .image-component .slideshow .slideshow-containers .prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+main .component .image-component .slideshow .slideshow-containers .next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+main .component .image-component .slideshow .slideshow-containers .prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+main .component .image-component .slideshow .slideshow-containers .text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+main .component .image-component .slideshow .slideshow-containers .numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+main .component .image-component .slideshow .slideshow-containers .dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+main .component .image-component .slideshow .slideshow-containers .activeOne, .dot:hover {
+  background-color: #717171;
+  background: var(--orange);
+}
+
+/* Fading animation */
+main .component .image-component .slideshow .slideshow-containers .fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+
+/* Image 02 */
+
+img {
+  vertical-align: middle;
+}
+
+/* Position the image container (needed to position the left and right arrows) */
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container {
+  position: relative;
+}
+
+/* Hide the images by default */
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container .mySlides {
+  display: none;
+}
+
+/* Add a pointer when hovering over the thumbnail images */
+.cursor {
+  cursor: pointer;
+}
+
+/* Next & previous buttons */
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container .prev,
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container .next {
+  cursor: pointer;
+  position: absolute;
+  top: 40%;
+  width: auto;
+  padding: 16px;
+  margin-top: -50px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Position the "next button" to the right */
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container .next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container .prev:hover,
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container .next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Number text (1/3 etc) */
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container .mySlidesTwo .numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* Container for image text */
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container .caption-container {
+  text-align: center;
+  background-color: #222;
+  padding: 2px 16px;
+  color: white;
+}
+
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container .row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Six columns side by side */
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container .row .column {
+  float: left;
+  width: 16.66%;
+}
+
+/* Add a transparency effect for thumnbail images */
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container .row .column .demo {
+  opacity: 0.6;
+}
+
+.activeTow,
+main .component .image-component .slideshow-gallery .slideshow-gallery-container .container .row .column .demo:hover {
+  opacity: 1;
+}
+
+
+
+/* Image 03 */
+
+
+
+main .component .image-component .image-grid .image-grid-container .row {
+  display: -ms-flexbox; /* IE10 */
+  display: flex;
+  -ms-flex-wrap: wrap; /* IE10 */
+  flex-wrap: wrap;
+  padding: 0 4px;
+}
+
+/* Create four equal columns that sits next to each other */
+main .component .image-component .image-grid .image-grid-container .row .column {
+  -ms-flex: 25%; /* IE10 */
+  flex: 25%;
+  max-width: 25%;
+  padding: 0 4px;
+}
+
+main .component .image-component .image-grid .image-grid-container .row .column img {
+  margin-top: 8px;
+  vertical-align: middle;
+  width: 100%;
+}
+
+/* Image 04 */
+
+
+/* Main section */
+main .component .image-component .blur-bg .blur-bg-container .hero {
+  position: relative;
+  height: 55vh; /* Full screen height */
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Background image with blur */
+main .component .image-component .blur-bg .blur-bg-container .hero .hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("img-01.jpg") center/cover no-repeat;
+  filter: blur(8px);
+  z-index: 1;
+}
+
+/* Foreground content */
+main .component .image-component .blur-bg .blur-bg-container .hero .hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+
+  background-color: rgba(0, 0, 0, 0.4); /* semi-transparent overlay */
+  border: 2px solid #fff;
+  padding: 30px 60px;
+  text-align: center;
+  color: white;
+  border-radius: 4px;
+
+   width: 80%;      /* make it wider */
+  max-width: 1000px; /* prevent it from being too big on large screens */
+}
+
+/* Text styling */
+main .component .image-component .blur-bg .blur-bg-container .hero .hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+main .component .image-component .blur-bg .blur-bg-container .hero .hero-content p {
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+/* Images Section Ends From Here */
+
+
+/* Buttons Section Starts From Here */
+
+/* Button One */
+
+main .component .button-component .animated-button .animated-button-container{
+    display: flex;
+    align-items: center;
+    gap: 2rem;;
+    flex-wrap: wrap;
+}
+
+main .component .button-component .animated-button .animated-button-container .button{
+    padding-left: .5rem;
+    padding-bottom: .5rem;
+    margin-top: 2rem;
+}
+
+main .component .button-component .animated-button .animated-button-container .button .btn{
+    padding: 15px 40px;
+    border: 3px solid var(--black);
+    outline: none;
+    color: var(--orange);
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 12px;
+    text-transform: capitalize;
+    font-size: 1.7rem;
+    font-weight: 400;
+}
+
+main .component .button-component .animated-button .animated-button-container .button .btn::after{
+    content: "";
+    z-index: -1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: var(--black);
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+
+main .component .button-component .animated-button .animated-button-container .button .btn::before{
+    content: "";
+    background: linear-gradient(45deg, #ff0000, #ff7300, #fffb00, #48ff00, #00ffd5, #002bff, #ff00c8, #ff0000);
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 600%;
+    z-index: -1;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    filter: blur(8px);
+    animation: glowing 20s linear infinite;
+    transition: opacity .3s ease-in-out;
+    border-radius: 10px;
+    opacity: 1;
+}
+
+main .component .button-component .animated-button .animated-button-container .button .btn:hover{
+    opacity: 1;
+    color: var(--black);
+    font-weight: bold;
+}
+
+main .component .button-component .animated-button .animated-button-container .button .btn:hover::after{
+    background: transparent;
+    
+}
+
+
+@keyframes glowing {
+    0% {
+        background-position: 0 0;
+    }
+    50%{
+        background-position: 400% 0;
+    }
+    100%{
+        background-position: 0 0;
+    }
+}
+
+
+/* Button Two */
+
+main .component .button-component .social-media-button .social-media-button-container .icons{
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+main .component .button-component .social-media-button .social-media-button-container .icons a{
+  text-decoration: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 22px;
+  border: 3px solid var(--white);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  background: var(--black-bg)
+}
+
+main .component .button-component .social-media-button .social-media-button-container .icons a:first-child{
+  color: var(--linkedin);
+  border: 3px solid var(--linkedin);
+  box-shadow: 0 0 25px var(--linkedin);
+}
+
+main .component .button-component .social-media-button .social-media-button-container .icons a:hover:first-child{
+  box-shadow: none;
+  background: var(--active-bg);
+}
+
+main .component .button-component .social-media-button .social-media-button-container .icons a:nth-child(2){
+  color: var(--instagram);
+  border: 3px solid var(--instagram);
+  box-shadow: 0 0 25px var(--instagram);
+}
+
+main .component .button-component .social-media-button .social-media-button-container .icons a:hover:nth-child(2){
+  box-shadow: none;
+  background: var(--active-bg);
+}
+
+main .component .button-component .social-media-button .social-media-button-container .icons a:nth-child(3){
+  color: var(--twitter);
+  border: 3px solid var(--twitter);
+  box-shadow: 0 0 25px var(--twitter);
+}
+
+main .component .button-component .social-media-button .social-media-button-container .icons a:hover:nth-child(3){
+  box-shadow: none;
+  background: var(--active-bg);
+}
+
+main .component .button-component .social-media-button .social-media-button-container .icons a:nth-child(4){
+  color: var(--facebook);
+  border: 3px solid var(--facebook);
+  box-shadow: 0 0 25px var(--facebook);
+}
+
+main .component .button-component .social-media-button .social-media-button-container .icons a:hover:nth-child(4){
+  box-shadow: none;
+  background: var(--active-bg);
+}
+
+main .component .button-component .social-media-button .social-media-button-container .icons a:last-child{
+  color: var(--youtube);
+  border: 3px solid var(--youtube);
+  box-shadow: 0 0 25px var(--youtube);
+}
+
+main .component .button-component .social-media-button .social-media-button-container .icons a:hover:last-child{
+  box-shadow: none;
+  background: var(--active-bg);
+}
+
+
+/* Button Three */
+
+main .component .button-component .loading-button .loading-button-container{
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+main .component .button-component .loading-button .loading-button-container .buttonload {
+  background-color: var(--menu-bg); /* Green background */
+  border: none; /* Remove borders */
+  color: var(--white); /* White text */
+  padding: 12px 24px; /* Some padding */
+  font-size: 16px; /* Set a font-size */
+}
+
+/* Add a right margin to each icon */
+main .component .button-component .loading-button .loading-button-container .buttonload .fa {
+  margin-left: -12px;
+  margin-right: 8px;
+  color: var(--orange);
+
+}
+
+/* Button Four */
+
+main .component .button-component .download-button .download-button-container{
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+main .component .button-component .download-button .download-button-container .btn {
+  background-color: var(--menu-bg);
+  border: none;
+  color: var(--white);
+  padding: 12px 30px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+main .component .button-component .download-button .download-button-container .btn i{
+  color: var(--orange);
+}
+
+/* Darker background on mouse-over */
+main .component .button-component .download-button .download-button-container .btn:hover {
+  background-color: var(--black);
+}
+
+
+/* Buttons Section Ends From Here */
+
+
+/* Forms Section Starts From Here */
+
+/* Form One */
+
+main .component .form-component .checkout-form .checkout-form-container .row {
+  display: -ms-flexbox; /* IE10 */
+  display: flex;
+  -ms-flex-wrap: wrap; /* IE10 */
+  flex-wrap: wrap;
+  margin: 0 -16px;
+}
+
+main .component .form-component .checkout-form .checkout-form-container .col-50 {
+  -ms-flex: 50%; /* IE10 */
+  flex: 50%;
+}
+
+main .component .form-component .checkout-form .checkout-form-container .col-50 h3{
+  font-size: 2.2rem;
+  color: var(--pink);
+}
+
+main .component .form-component .checkout-form .checkout-form-container .col-75 {
+  -ms-flex: 75%; /* IE10 */
+  flex: 75%;
+}
+
+main .component .form-component .checkout-form .checkout-form-container .col-50,
+main .component .form-component .checkout-form .checkout-form-container .col-75 {
+  padding: 0 16px;
+}
+
+main .component .form-component .checkout-form .checkout-form-container .container {
+  background-color: var(--black-bg);
+  padding: 5px 20px 15px 20px;
+  border: 1px solid lightgrey;
+  border-radius: 3px;
+}
+
+main .component .form-component .checkout-form .checkout-form-container input::placeholder{
+  font-size: 1.3rem;
+}
+
+main .component .form-component .checkout-form .checkout-form-container input[type=text] {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+main .component .form-component .checkout-form .checkout-form-container label {
+  margin-bottom: 10px;
+  display: block;
+  font-size: 1.5rem;
+  color: var(--white);
+}
+
+main .component .form-component .checkout-form .checkout-form-container label i{
+  color: var(--orange);
+}
+
+main .component .form-component .checkout-form .checkout-form-container .icon-container {
+  margin-bottom: 20px;
+  padding: 7px 0;
+  font-size: 24px;
+}
+
+main .component .form-component .checkout-form .checkout-form-container .btn {
+  background-color: var(--pink);
+  color: var(--white);
+  font-weight: bold;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  width: 100%;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+main .component .form-component .checkout-form .checkout-form-container .btn:hover {
+  background-color: var(--black);
+}
+
+
+/* Form Two */
+
+main .component .form-component .contact-form .contact-form-container input[type=text], select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  resize: vertical;
+}
+
+main .component .form-component .contact-form .contact-form-container input[type=submit] {
+  background-color: var(--pink);
+  color: var(--white);
+  font-weight: bold;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+main .component .form-component .contact-form .contact-form-container input[type=submit]:hover {
+  background-color: var(--black);
+}
+
+main .component .form-component .contact-form .contact-form-container input::placeholder{
+  font-size: 1.3rem;
+}
+
+main .component .form-component .contact-form .contact-form-container .container {
+  background-color: var(--gray-bg);
+  padding: 20px;
+  border: 1px solid #f1f1f1;
+}
+
+main .component .form-component .contact-form .contact-form-container .container label{
+  font-size: 1.8rem;
+  color: var(--orange);
+}
+
+/* Form three */
+
+
+main .component .form-component .login-form .login-form-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+main .component .form-component .login-form .login-form-container form{
+  background: var(--black-bg);
+  width:40rem;
+  padding:2rem;
+  box-shadow: var(--box-shadow);
+  border-radius: .5rem;
+  margin:2rem;
+}
+
+main .component .form-component .login-form .login-form-container form h3{
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  color: var(--pink);
+  text-align: center;
+}
+
+main .component .form-component .login-form .login-form-container form span{
+  display: block;
+  font-size: 2rem;
+  padding-top: 1rem;
+  color: var(--orange);
+}
+
+main .component .form-component .login-form .login-form-container form .box{
+  width: 100%;
+  margin:.7rem 0;
+  font-size: 1.8rem;
+  border: var(--border);
+  border-radius: .5rem;
+  padding: 1rem 1.2rem;
+  color: var(--black);
+  text-transform: none;
+}
+
+main .component .form-component .login-form .login-form-container form .checkbox{
+  display:flex;
+  align-items: center;
+  gap:.5rem;
+  padding:1rem 0;
+}
+
+main .component .form-component .login-form .login-form-container form .checkbox label{
+  font-size: 1.7rem;
+  color: var(--pink);
+  cursor: pointer;
+}
+
+main .component .form-component .login-form .login-form-container form .btn{
+  text-align: center;
+  width: 100%;
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  color: var(--white);
+  background: var(--pink);
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+main .component .form-component .login-form .login-form-container form .btn:hover{
+  background: var(--black);
+}
+
+main .component .form-component .login-form .login-form-container form p{
+  padding-top: .8rem;
+  color: var(--white);
+  font-size: 1.8rem;
+}
+
+main .component .form-component .login-form .login-form-container form p a{
+  color: var(--orange);
+  text-decoration: underline;
+}
+
+
+/* Form four */
+
+main .component .form-component .newsletter-form .newsletter-form-container form {
+  border: 3px solid #f1f1f1;
+  font-family: Arial;
+  background: var(--menu-bg);
+}
+
+main .component .form-component .newsletter-form .newsletter-form-container .container {
+  padding: 20px;
+  background-color: var(--black-bg);
+  color: var(--white);
+}
+
+main .component .form-component .newsletter-form .newsletter-form-container .container h2{
+  font-size: 2.4rem;
+  color: var(--pink);
+}
+
+main .component .form-component .newsletter-form .newsletter-form-container .container p{
+  font-size: 1.6rem;
+  color: var(--white);
+}
+
+main .component .form-component .newsletter-form .newsletter-form-container .container label{
+  font-size: 1.8rem;
+  color: var(--orange);
+}
+
+main .component .form-component .newsletter-form .newsletter-form-container input[type=text], input[type=submit] {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+main .component .form-component .newsletter-form .newsletter-form-container input[type=checkbox] {
+  margin-top: 16px;
+}
+
+main .component .form-component .newsletter-form .newsletter-form-container input[type=submit] {
+  background-color: var(--pink);
+  color: var(--white);
+  font-size: 2rem;
+  font-weight: bold;
+  border: none;
+}
+
+main .component .form-component .newsletter-form .newsletter-form-container input[type=submit]:hover {
+  background: var(--black);
+}
+
+
+
+/* Forms Section Ends From Here */
+
+
+/* Other Section Starts From Here */
+
+/* Modal */
+main .component .other-component .model .model-container .content button{
+  padding: 15px 40px;
+  border-radius: 2px;
+  outline: none;
+  color: var(--white);
+  background: var(--gray-bg);
+  cursor: pointer;
+  text-transform: capitalize;
+  font-size: 1.8rem;
+  
+}
+
+main .component .other-component .model .model-container .content button:hover{
+  background: var(--black);
+}
+
+
+main .component .other-component .model .model-container .content .modal-box {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+main .component .other-component .model .model-container .content .modal-box .modal-content {
+  background: var(--black-bg);
+  padding: 20px;
+  border-radius: 6px;
+  max-width: 400px;
+  text-align: center;
+  
+}
+
+main .component .other-component .model .model-container .modal-content h3{
+  font-size: 2.5rem;
+  color: var(--white);
+}
+
+main .component .other-component .model .model-container .modal-content{
+  font-size: 1.5rem;
+  color: var(--orange);
+}
+
+ main .component .other-component .model .model-container .close {
+  float: right;
+  cursor: pointer;
+  font-size: 4rem;
+  color: var(--pink);
+}
+
+
+/* Accordion */
+main .component .other-component .accordion .accordion-container .content .accordion-item .accordion-header {
+  background: var(--menu-bg);
+  color: var(--orange);
+  font-size: 1.8rem;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  margin-bottom: 5px;
+}
+main .component .other-component .accordion .accordion-container .content .accordion-item .accordion-content {
+  display: none;
+  padding: 10px;
+  background: var(--black);
+  font-size: 1.5rem;
+  color: var(--white);
+}
+
+/* Tabs */
+
+main .component .other-component .tab .tab-container .tabs .tab-button {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  color: var(--white);
+  font-size: 1.7rem;
+}
+
+main .component .other-component .tab .tab-container .tabs .tab-button i{
+  color: var(--orange);
+  margin-right: .5rem;
+  font-size: 1.7rem;
+}
+
+main .component .other-component .tab .tab-container .tabs .tab-button.active {
+  background-color: var(--active-bg);
+  color: white;
+}
+
+main .component .other-component .tab .tab-container .tabs .tab-button{
+  background: var(--menu-bg);
+}
+
+main .component .other-component .tab .tab-container .tabs .tab-button:hover{
+  background: black;
+}
+
+main .component .other-component .tab .tab-container .tab-content {
+  display: none;
+  padding: 15px;
+  background: var(--black);
+  margin-top: 10px;
+  color: var(--pink);
+  font-size: 1.5rem;
+}
+main .component .other-component .tab .tab-container .tab-content.active {
+  display: block;
+}
+
+/* Other Section Ends From Here */
+
+
+/* Footer Styles */
+.footer {
+  background: #111827;
+  color: #f3f4f6;
+  padding: 2rem 1rem;
+  margin-top: 2rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-brand h2 {
+  font-size: 2.5rem;
+  color: var(--orange);
+}
+
+.footer-brand h2 span{
+  color: var(--pink);
+}
+
+.footer-brand p{
+  font-size: 1.5rem;
+}
+
+.footer-links a {
+  display: block;
+  margin: 0.3rem 0;
+  color: #d1d5db;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-size: 1.7rem;
+}
+
+.footer-links a:hover {
+  color: var(--pink);
+}
+
+.footer-social a {
+  margin-right: 1rem;
+  color: var(--orange);
+  font-size: 2rem;
+  transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+  color: var(--pink);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 2rem;
+  color: var(--pink);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+/* media queries  */
+
+@media (max-width:991px){
+
+  html{
+    font-size: 55%;
+  }
+
+  /* Header Section Ends Here */
+
+
+}
+
+
+
+@media (max-width:768px){
+
+  html{
+    font-size: 50%;
+  }
+
+  /* menu 01 */
+
+  main .component .menu-component .menu-component-container .menu .menu-container .icon-bar a {
+    font-size: 30px;
+  }
+  
+  /* menu 02 */
+
+  main .component .menu-component .menu-component-container .menu .menu-container .navbar a {
+    padding: 8px 16px;
+    font-size: 15px;
+  }
+
+  /* menu 03 */
+
+  main .component .image-component .image-grid .image-grid-container .row .column {
+    -ms-flex: 50%;
+    flex: 50%;
+    max-width: 50%;
+  }
+
+  /* Form One */
+
+  main .component .form-component .checkout-form .checkout-form-container .row {
+    flex-direction: column-reverse;
+  }
+
+
+}
+
+@media (max-width:550px){
+
+  html{
+    font-size: 40%;
+  }
+
+  /* menu 01 */
+
+  main .component .menu-component .menu-component-container .menu .menu-container .icon-bar a {
+    font-size: 26px;
+  }
+
+  /* menu 02 */
+
+  main .component .menu-component .menu-component-container .menu .menu-container .navbar a {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  /* menu 03 */
+
+  main .component .image-component .image-grid .image-grid-container .row .column {
+    -ms-flex: 100%;
+    flex: 100%;
+    max-width: 100%;
+  }
+
+
+  /* Header Section Ends Here */
+
+}
